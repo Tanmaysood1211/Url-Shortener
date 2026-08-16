@@ -1,4 +1,6 @@
-# 🔗 High-Performance URL Shortener
+![Project Banner](./banner.png)
+
+🔗 High-Performance URL Shortener
 
 A backend URL shortening service built with **Node.js**, **Express**, **PostgreSQL**, and **Redis** — designed to handle high-traffic redirects with low-latency caching.
 
